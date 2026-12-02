@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - chefdon
   type: vless
-  server: support.zoom.us
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -58,7 +58,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 05 - chefdon
   type: vless
-  server: 170.114.46.6
+  server: 170.114.45.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -71,7 +71,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 06 - chefdon
   type: vless
-  server: 170.114.45.6
+  server: 170.114.46.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -83,6 +83,45 @@ proxies:
     headers:
       Host: free.nadun.store
 - name: 🇱🇰 LK 07 - chefdon
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 08 - chefdon
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 09 - chefdon
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 10 - chefdon
   type: vless
   server: 170.114.45.6
   port: 8080
@@ -107,6 +146,9 @@ proxy-groups:
   - 🇱🇰 LK 05 - chefdon
   - 🇱🇰 LK 06 - chefdon
   - 🇱🇰 LK 07 - chefdon
+  - 🇱🇰 LK 08 - chefdon
+  - 🇱🇰 LK 09 - chefdon
+  - 🇱🇰 LK 10 - chefdon
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -119,5 +161,8 @@ proxy-groups:
   - 🇱🇰 LK 05 - chefdon
   - 🇱🇰 LK 06 - chefdon
   - 🇱🇰 LK 07 - chefdon
+  - 🇱🇰 LK 08 - chefdon
+  - 🇱🇰 LK 09 - chefdon
+  - 🇱🇰 LK 10 - chefdon
 rules:
 - MATCH,PROXIES
