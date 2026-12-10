@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - chefdon
   type: vless
+  server: 104.24.9.103
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 02 - chefdon
+  type: vless
   server: oracle.585456.xyz
   port: 443
   uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
@@ -18,22 +32,9 @@ proxies:
     path: /oracle-ws
     headers:
       Host: oracle.585456.xyz
-- name: 🌐 其他地区 (Other) 02 - chefdon
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
 - name: 🌐 其他地区 (Other) 03 - chefdon
   type: vless
-  server: 172.64.150.205
+  server: 104.26.14.111
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -47,6 +48,20 @@ proxies:
       Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 04 - chefdon
   type: vless
+  server: 104.16.111.202
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 05 - chefdon
+  type: vless
   server: 162.159.254.3
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
@@ -59,6 +74,34 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 06 - chefdon
+  type: vless
+  server: oracle.585456.xyz
+  port: 443
+  uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: oracle.585456.xyz
+  network: ws
+  ws-opts:
+    path: /oracle-ws
+    headers:
+      Host: oracle.585456.xyz
+- name: 🌐 其他地区 (Other) 07 - chefdon
+  type: vless
+  server: 104.17.3.81
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
@@ -68,6 +111,9 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - chefdon
   - 🌐 其他地区 (Other) 03 - chefdon
   - 🌐 其他地区 (Other) 04 - chefdon
+  - 🌐 其他地区 (Other) 05 - chefdon
+  - 🌐 其他地区 (Other) 06 - chefdon
+  - 🌐 其他地区 (Other) 07 - chefdon
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -77,5 +123,8 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - chefdon
   - 🌐 其他地区 (Other) 03 - chefdon
   - 🌐 其他地区 (Other) 04 - chefdon
+  - 🌐 其他地区 (Other) 05 - chefdon
+  - 🌐 其他地区 (Other) 06 - chefdon
+  - 🌐 其他地区 (Other) 07 - chefdon
 rules:
 - MATCH,PROXIES
