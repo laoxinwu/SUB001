@@ -6,16 +6,13 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - chefdon
   type: vless
-  server: 619d4dt.pl12.safetunn.shop
+  server: 144.31.171.12
   port: 443
-  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
-  servername: 619d4dt.pl12.safetunn.shop
-  client-fingerprint: firefox
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 02 - chefdon
   type: vless
   server: 144.31.171.20
@@ -27,16 +24,13 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - chefdon
   type: vless
-  server: 84.75.64.244
+  server: 144.31.171.1
   port: 443
-  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
-  servername: 619d4dt.pl12.safetunn.shop
-  client-fingerprint: firefox
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 04 - chefdon
   type: vless
   server: 144.31.171.12
@@ -47,57 +41,6 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 05 - chefdon
-  type: vless
-  server: 95e489t.pl17.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇵🇱 PL 06 - chefdon
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 07 - chefdon
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 08 - chefdon
-  type: vless
-  server: 84.75.64.210
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇵🇱 PL 09 - chefdon
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 10 - chefdon
   type: vless
   server: 144.31.171.20
   port: 443
@@ -116,11 +59,6 @@ proxy-groups:
   - 🇵🇱 PL 03 - chefdon
   - 🇵🇱 PL 04 - chefdon
   - 🇵🇱 PL 05 - chefdon
-  - 🇵🇱 PL 06 - chefdon
-  - 🇵🇱 PL 07 - chefdon
-  - 🇵🇱 PL 08 - chefdon
-  - 🇵🇱 PL 09 - chefdon
-  - 🇵🇱 PL 10 - chefdon
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,10 +69,5 @@ proxy-groups:
   - 🇵🇱 PL 03 - chefdon
   - 🇵🇱 PL 04 - chefdon
   - 🇵🇱 PL 05 - chefdon
-  - 🇵🇱 PL 06 - chefdon
-  - 🇵🇱 PL 07 - chefdon
-  - 🇵🇱 PL 08 - chefdon
-  - 🇵🇱 PL 09 - chefdon
-  - 🇵🇱 PL 10 - chefdon
 rules:
 - MATCH,PROXIES
