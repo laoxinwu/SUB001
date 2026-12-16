@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇵 NP 01 - chefdon",
+        "🇳🇵 NP 02 - chefdon",
+        "🇳🇵 NP 03 - chefdon",
+        "🇳🇵 NP 04 - chefdon",
+        "🇳🇵 NP 05 - chefdon",
+        "🇳🇵 NP 06 - chefdon"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇵 NP 01 - chefdon",
+        "🇳🇵 NP 02 - chefdon",
+        "🇳🇵 NP 03 - chefdon",
+        "🇳🇵 NP 04 - chefdon",
+        "🇳🇵 NP 05 - chefdon",
+        "🇳🇵 NP 06 - chefdon"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
