@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - chefdon
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: 🇱🇻 LV 02 - chefdon
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,17 +39,6 @@ proxies:
   servername: ''
 - name: 🇱🇻 LV 04 - chefdon
   type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 05 - chefdon
-  type: vmess
   server: 87.82.206.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -59,39 +48,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.206.17
-- name: 🇱🇻 LV 06 - chefdon
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 07 - chefdon
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 08 - chefdon
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -101,10 +57,6 @@ proxy-groups:
   - 🇱🇻 LV 02 - chefdon
   - 🇱🇻 LV 03 - chefdon
   - 🇱🇻 LV 04 - chefdon
-  - 🇱🇻 LV 05 - chefdon
-  - 🇱🇻 LV 06 - chefdon
-  - 🇱🇻 LV 07 - chefdon
-  - 🇱🇻 LV 08 - chefdon
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -114,9 +66,5 @@ proxy-groups:
   - 🇱🇻 LV 02 - chefdon
   - 🇱🇻 LV 03 - chefdon
   - 🇱🇻 LV 04 - chefdon
-  - 🇱🇻 LV 05 - chefdon
-  - 🇱🇻 LV 06 - chefdon
-  - 🇱🇻 LV 07 - chefdon
-  - 🇱🇻 LV 08 - chefdon
 rules:
 - MATCH,PROXIES
