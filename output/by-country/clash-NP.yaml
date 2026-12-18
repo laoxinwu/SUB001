@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 02 - chefdon
   type: vmess
   server: 147.136.86.6
@@ -28,17 +28,6 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 03 - chefdon
   type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 04 - chefdon
-  type: vmess
   server: 147.136.86.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -48,6 +37,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇵 NP 04 - chefdon
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 147.136.86.8
 - name: 🇳🇵 NP 05 - chefdon
   type: vmess
   server: 147.136.86.6
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 06 - chefdon
   type: vmess
   server: 147.136.86.6
@@ -72,6 +72,17 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 07 - chefdon
   type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 08 - chefdon
+  type: vmess
   server: 147.136.86.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -81,7 +92,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 08 - chefdon
+- name: 🇳🇵 NP 09 - chefdon
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 10 - chefdon
   type: vmess
   server: 147.136.86.6
   port: 11371
@@ -92,6 +114,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇵 NP 11 - chefdon
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 12 - chefdon
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 13 - chefdon
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,6 +160,11 @@ proxy-groups:
   - 🇳🇵 NP 06 - chefdon
   - 🇳🇵 NP 07 - chefdon
   - 🇳🇵 NP 08 - chefdon
+  - 🇳🇵 NP 09 - chefdon
+  - 🇳🇵 NP 10 - chefdon
+  - 🇳🇵 NP 11 - chefdon
+  - 🇳🇵 NP 12 - chefdon
+  - 🇳🇵 NP 13 - chefdon
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -118,5 +178,10 @@ proxy-groups:
   - 🇳🇵 NP 06 - chefdon
   - 🇳🇵 NP 07 - chefdon
   - 🇳🇵 NP 08 - chefdon
+  - 🇳🇵 NP 09 - chefdon
+  - 🇳🇵 NP 10 - chefdon
+  - 🇳🇵 NP 11 - chefdon
+  - 🇳🇵 NP 12 - chefdon
+  - 🇳🇵 NP 13 - chefdon
 rules:
 - MATCH,PROXIES
