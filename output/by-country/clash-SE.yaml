@@ -5,15 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - chefdon
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 78.232.5.178
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: f75264.qevdul.ir
 - name: 🇸🇪 SE 02 - chefdon
   type: vless
-  server: 212.189.119.153
+  server: 5.78.27.123
   port: 443
   uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
   udp: true
@@ -30,35 +32,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇸🇪 SE 04 - chefdon
-  type: vless
-  server: 78.232.32.197
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: f75264.qevdul.ir
-- name: 🇸🇪 SE 05 - chefdon
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 06 - chefdon
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 07 - chefdon
   type: vmess
   server: 151.247.88.26
   port: 1270
@@ -69,33 +44,60 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 08 - chefdon
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 09 - chefdon
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 10 - chefdon
+- name: 🇸🇪 SE 05 - chefdon
   type: vless
-  server: 212.189.119.151
+  server: 78.232.4.205
   port: 443
   uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
   udp: true
   tls: true
   skip-cert-verify: true
   servername: f75264.qevdul.ir
+- name: 🇸🇪 SE 06 - chefdon
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 07 - chefdon
+  type: vless
+  server: 212.189.119.153
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: f75264.qevdul.ir
+- name: 🇸🇪 SE 08 - chefdon
+  type: vless
+  server: 78.232.6.168
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: f75264.qevdul.ir
+- name: 🇸🇪 SE 09 - chefdon
+  type: vless
+  server: 78.232.4.117
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: f75264.qevdul.ir
+- name: 🇸🇪 SE 10 - chefdon
+  type: vmess
+  server: 151.247.88.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.69
 - name: 🇸🇪 SE 11 - chefdon
   type: vmess
   server: 151.247.88.44
@@ -108,23 +110,25 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇸🇪 SE 12 - chefdon
-  type: ss
-  server: 151.247.88.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 212.189.119.151
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: f75264.qevdul.ir
 - name: 🇸🇪 SE 13 - chefdon
   type: vmess
-  server: 151.247.88.69
-  port: 11371
+  server: 138.199.55.230
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.69
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 14 - chefdon
   type: vless
   server: 78.232.2.237
@@ -136,6 +140,24 @@ proxies:
   servername: f75264.qevdul.ir
 - name: 🇸🇪 SE 15 - chefdon
   type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 16 - chefdon
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 17 - chefdon
+  type: vmess
   server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -145,7 +167,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇪 SE 16 - chefdon
+- name: 🇸🇪 SE 18 - chefdon
   type: vmess
   server: 62.93.166.169
   port: 1270
@@ -156,27 +178,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 17 - chefdon
-  type: vmess
-  server: 45.159.13.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 18 - chefdon
+- name: 🇸🇪 SE 19 - chefdon
   type: ss
-  server: 151.247.88.9
+  server: 45.159.13.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 19 - chefdon
+- name: 🇸🇪 SE 20 - chefdon
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 21 - chefdon
   type: vmess
-  server: 62.93.166.148
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -185,15 +203,22 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 20 - chefdon
+- name: 🇸🇪 SE 22 - chefdon
   type: vless
-  server: 78.232.4.205
+  server: 78.232.32.197
   port: 443
   uuid: 7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30
   udp: true
   tls: true
   skip-cert-verify: true
   servername: f75264.qevdul.ir
+- name: 🇸🇪 SE 23 - chefdon
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -219,6 +244,9 @@ proxy-groups:
   - 🇸🇪 SE 18 - chefdon
   - 🇸🇪 SE 19 - chefdon
   - 🇸🇪 SE 20 - chefdon
+  - 🇸🇪 SE 21 - chefdon
+  - 🇸🇪 SE 22 - chefdon
+  - 🇸🇪 SE 23 - chefdon
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -244,5 +272,8 @@ proxy-groups:
   - 🇸🇪 SE 18 - chefdon
   - 🇸🇪 SE 19 - chefdon
   - 🇸🇪 SE 20 - chefdon
+  - 🇸🇪 SE 21 - chefdon
+  - 🇸🇪 SE 22 - chefdon
+  - 🇸🇪 SE 23 - chefdon
 rules:
 - MATCH,PROXIES
