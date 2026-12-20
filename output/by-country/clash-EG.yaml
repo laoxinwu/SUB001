@@ -49,17 +49,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇪🇬 EG 05 - chefdon
-  type: vmess
-  server: 87.83.235.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇪🇬 EG 06 - chefdon
   type: ss
   server: 87.83.235.9
   port: 19999
@@ -76,7 +65,6 @@ proxy-groups:
   - 🇪🇬 EG 03 - chefdon
   - 🇪🇬 EG 04 - chefdon
   - 🇪🇬 EG 05 - chefdon
-  - 🇪🇬 EG 06 - chefdon
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -87,6 +75,5 @@ proxy-groups:
   - 🇪🇬 EG 03 - chefdon
   - 🇪🇬 EG 04 - chefdon
   - 🇪🇬 EG 05 - chefdon
-  - 🇪🇬 EG 06 - chefdon
 rules:
 - MATCH,PROXIES
