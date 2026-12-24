@@ -6,26 +6,12 @@ log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - chefdon
   type: ss
-  server: 152.233.3.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 02 - chefdon
-  type: ss
-  server: 151.244.14.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 03 - chefdon
-  type: ss
   server: 151.244.14.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇾 MY 04 - chefdon
+- name: 🇲🇾 MY 02 - chefdon
   type: vmess
   server: 152.233.3.33
   port: 1270
@@ -36,16 +22,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 05 - chefdon
+- name: 🇲🇾 MY 03 - chefdon
   type: ss
   server: 152.233.3.33
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇾 MY 06 - chefdon
+- name: 🇲🇾 MY 04 - chefdon
   type: ss
-  server: 151.244.14.9
+  server: 152.233.3.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 05 - chefdon
+  type: ss
+  server: 151.244.14.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -60,7 +53,6 @@ proxy-groups:
   - 🇲🇾 MY 03 - chefdon
   - 🇲🇾 MY 04 - chefdon
   - 🇲🇾 MY 05 - chefdon
-  - 🇲🇾 MY 06 - chefdon
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,6 +63,5 @@ proxy-groups:
   - 🇲🇾 MY 03 - chefdon
   - 🇲🇾 MY 04 - chefdon
   - 🇲🇾 MY 05 - chefdon
-  - 🇲🇾 MY 06 - chefdon
 rules:
 - MATCH,PROXIES
