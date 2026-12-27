@@ -6,7 +6,29 @@ log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - chefdon
   type: vmess
-  server: 151.244.213.44
+  server: 151.244.213.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.6
+- name: 🇧🇷 BR 02 - chefdon
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 03 - chefdon
+  type: vmess
+  server: 151.244.213.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -15,35 +37,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 02 - chefdon
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇧🇷 BR 03 - chefdon
+- name: 🇧🇷 BR 04 - chefdon
   type: ss
-  server: 151.244.213.36
+  server: 151.244.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 04 - chefdon
-  type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.33
 - name: 🇧🇷 BR 05 - chefdon
   type: vmess
   server: 151.244.213.62
@@ -56,13 +56,6 @@ proxies:
   skip-cert-verify: true
   servername: 151.244.213.62
 - name: 🇧🇷 BR 06 - chefdon
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 07 - chefdon
   type: vmess
   server: 151.244.213.51
   port: 11371
@@ -73,9 +66,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.51
+- name: 🇧🇷 BR 07 - chefdon
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇷 BR 08 - chefdon
   type: vmess
-  server: 151.244.213.62
+  server: 151.244.213.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -86,8 +90,8 @@ proxies:
   servername: ''
 - name: 🇧🇷 BR 09 - chefdon
   type: vmess
-  server: 151.244.213.42
-  port: 11371
+  server: 151.244.213.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -96,86 +100,56 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇷 BR 10 - chefdon
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇷 BR 11 - chefdon
-  type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 12 - chefdon
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇧🇷 BR 13 - chefdon
-  type: vmess
-  server: 151.244.213.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.60
-- name: 🇧🇷 BR 14 - chefdon
-  type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.33
-- name: 🇧🇷 BR 15 - chefdon
   type: ss
-  server: 151.244.213.45
+  server: 151.244.213.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 16 - chefdon
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 17 - chefdon
+- name: 🇧🇷 BR 11 - chefdon
   type: ss
   server: 151.244.213.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 18 - chefdon
+- name: 🇧🇷 BR 12 - chefdon
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 13 - chefdon
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.35
+- name: 🇧🇷 BR 14 - chefdon
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 15 - chefdon
+  type: vmess
+  server: 151.244.213.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.44
+- name: 🇧🇷 BR 16 - chefdon
   type: vmess
   server: 151.244.213.42
   port: 11371
@@ -186,68 +160,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.42
-- name: 🇧🇷 BR 19 - chefdon
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 20 - chefdon
+- name: 🇧🇷 BR 17 - chefdon
   type: vmess
-  server: 151.244.213.60
+  server: 151.244.213.24
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.60
-- name: 🇧🇷 BR 21 - chefdon
-  type: vmess
-  server: 151.244.213.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.53
-- name: 🇧🇷 BR 22 - chefdon
-  type: vmess
-  server: 151.244.213.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.60
-- name: 🇧🇷 BR 23 - chefdon
-  type: vmess
-  server: 151.244.213.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.53
-- name: 🇧🇷 BR 24 - chefdon
-  type: ss
-  server: 103.14.27.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 25 - chefdon
-  type: vmess
-  server: 103.88.232.55
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -255,18 +171,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 26 - chefdon
+- name: 🇧🇷 BR 18 - chefdon
   type: vmess
-  server: 103.14.27.207
-  port: 1270
+  server: 151.244.213.60
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇷 BR 27 - chefdon
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 19 - chefdon
   type: ss
   server: 103.14.27.77
   port: 19999
@@ -297,14 +213,6 @@ proxy-groups:
   - 🇧🇷 BR 17 - chefdon
   - 🇧🇷 BR 18 - chefdon
   - 🇧🇷 BR 19 - chefdon
-  - 🇧🇷 BR 20 - chefdon
-  - 🇧🇷 BR 21 - chefdon
-  - 🇧🇷 BR 22 - chefdon
-  - 🇧🇷 BR 23 - chefdon
-  - 🇧🇷 BR 24 - chefdon
-  - 🇧🇷 BR 25 - chefdon
-  - 🇧🇷 BR 26 - chefdon
-  - 🇧🇷 BR 27 - chefdon
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -329,13 +237,5 @@ proxy-groups:
   - 🇧🇷 BR 17 - chefdon
   - 🇧🇷 BR 18 - chefdon
   - 🇧🇷 BR 19 - chefdon
-  - 🇧🇷 BR 20 - chefdon
-  - 🇧🇷 BR 21 - chefdon
-  - 🇧🇷 BR 22 - chefdon
-  - 🇧🇷 BR 23 - chefdon
-  - 🇧🇷 BR 24 - chefdon
-  - 🇧🇷 BR 25 - chefdon
-  - 🇧🇷 BR 26 - chefdon
-  - 🇧🇷 BR 27 - chefdon
 rules:
 - MATCH,PROXIES
