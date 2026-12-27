@@ -5,20 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇭 PH 01 - chefdon
+  type: ss
+  server: 217.119.143.11
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇭 PH 02 - chefdon
   type: vmess
   server: 217.119.143.10
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇭 PH 02 - chefdon
-  type: vmess
-  server: 217.119.143.17
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -36,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 04 - chefdon
   type: vmess
   server: 217.119.143.10
@@ -47,14 +43,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 05 - chefdon
-  type: ss
-  server: 217.119.143.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇵🇭 PH 06 - chefdon
   type: vmess
   server: 217.119.143.10
@@ -67,6 +67,35 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇵🇭 PH 07 - chefdon
+  type: ss
+  server: 217.119.143.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇭 PH 08 - chefdon
+  type: vmess
+  server: 217.119.143.17
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 09 - chefdon
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 10 - chefdon
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -77,17 +106,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 08 - chefdon
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -101,6 +119,8 @@ proxy-groups:
   - 🇵🇭 PH 06 - chefdon
   - 🇵🇭 PH 07 - chefdon
   - 🇵🇭 PH 08 - chefdon
+  - 🇵🇭 PH 09 - chefdon
+  - 🇵🇭 PH 10 - chefdon
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -114,5 +134,7 @@ proxy-groups:
   - 🇵🇭 PH 06 - chefdon
   - 🇵🇭 PH 07 - chefdon
   - 🇵🇭 PH 08 - chefdon
+  - 🇵🇭 PH 09 - chefdon
+  - 🇵🇭 PH 10 - chefdon
 rules:
 - MATCH,PROXIES
