@@ -5,6 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - chefdon
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 02 - chefdon
+  type: vless
+  server: 81.2.237.88
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 03 - chefdon
   type: vmess
   server: 91.146.124.8
   port: 1270
@@ -14,28 +32,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇿 CZ 02 - chefdon
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 03 - chefdon
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
+  servername: None
 - name: 🇨🇿 CZ 04 - chefdon
   type: vless
-  server: arubcheck2.footballfantasyforum.com
+  server: 81.2.237.88
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -52,10 +52,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇨🇿 CZ 06 - chefdon
   type: vless
-  server: 81.2.237.88
+  server: arubcheck2.footballfantasyforum.com
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -63,6 +63,13 @@ proxies:
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 07 - chefdon
+  type: ss
+  server: 152.233.16.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇿 CZ 08 - chefdon
   type: vless
   server: 81.2.237.88
   port: 8443
@@ -71,7 +78,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 08 - chefdon
+- name: 🇨🇿 CZ 09 - chefdon
   type: vmess
   server: 91.146.124.8
   port: 1270
@@ -82,13 +89,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 91.146.124.8
-- name: 🇨🇿 CZ 09 - chefdon
-  type: ss
-  server: 152.233.16.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
