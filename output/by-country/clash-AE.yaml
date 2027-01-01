@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - chefdon
-  type: vmess
-  server: 151.247.78.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇪 阿联酋 (UAE) 02 - chefdon
   type: vless
   server: 84.235.244.108
   port: 22573
@@ -34,13 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇦🇪 阿联酋 (UAE) 01 - chefdon
-  - 🇦🇪 阿联酋 (UAE) 02 - chefdon
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇦🇪 阿联酋 (UAE) 01 - chefdon
-  - 🇦🇪 阿联酋 (UAE) 02 - chefdon
 rules:
 - MATCH,PROXIES
